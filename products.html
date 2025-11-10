@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OY Clothes — Тауарлар және Блог</title>
+    <meta name="description" content="Біздің өнімдер, коллекциялар және киім жасау туралы блог-публикациялар.">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@0.9.4/css/bulma.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Geologica:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/oy-styles-min.css">
+    <style>
+        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue", sans-serif; }
+        .footer-minimal { border-top: 1px solid #ededed; padding: 2rem 1.5rem; }
+        .navbar-minimal { border-bottom: 1px solid #ededed; }
+        .product-card { 
+            border: none; 
+            border-radius: 0; /* Тегіс дизайн */
+            transition: box-shadow 0.3s ease, transform 0.3s ease;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+        }
+        .product-card:hover { 
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1); 
+            transform: translateY(-4px); 
+        }
+        .card-image { border-bottom: 1px solid #ededed; }
+        .card-content { flex-grow: 1; display: flex; flex-direction: column; }
+        .product-price { color: #363636; } /* Бағаны қара түспен ерекшелеу */
+        
+        /* Категориялар навигациясы */
+        .category-nav { border-bottom: 1px solid #ededed; margin-bottom: 2rem; }
+        .category-nav a { padding: 0.5rem 1.5rem; color: #7a7a7a; border-bottom: 2px solid transparent; transition: all 0.2s; }
+        .category-nav a.is-active, .category-nav a:hover { color: #363636; border-bottom-color: #363636; font-weight: 600; }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-minimal is-white" role="navigation" aria-label="main navigation">
+        <div class="container">
+            <div class="navbar-brand">
+                <a class="navbar-item is-size-4 has-text-weight-bold" href="index.html">OY Clothes</a>
+            </div>
+            <div id="navbarBasicExample" class="navbar-menu">
+                <div class="navbar-end">
+                    <a class="navbar-item" href="products.html">Тауарлар</a>
+                    <a class="navbar-item" href="about.html">Компания</a>
+                    <a class="navbar-item" href="contact.html">Байланыс</a>
+                    <a class="navbar-item" href="team.html">Команда</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <section class="section is-medium">
+        <div class="container is-max-widescreen">
+            
+            <div class="has-text-centered mb-6">
+                <h1 class="title is-2 has-text-weight-light">Жаңа Коллекциялар</h1>
+                <p class="subtitle is-5 has-text-grey">Заманауи үлгілер мен ең танымал өнімдер.</p>
+            </div>
+            
+            <div class="category-nav has-text-centered mb-6">
+                <a href="#" class="is-active">Жаңа келді</a>
+                <a href="#">Ерлер</a>
+                <a href="#">Әйелдер</a>
+                <a href="#">Балалар</a>
+                <a href="#">Аксессуарлар</a>
+                <a href="#">Арнайы топтамалар</a>
+            </div>
+
+            <div class="columns is-multiline is-variable is-4">
+                
+                <div class="column is-one-quarter-desktop is-half-tablet">
+                    <div class="card product-card">
+                        <div class="card-image">
+                            <figure class="image is-4by5">
+                                <img src="css/images/красный кастт.jpeg" alt="Жігіттерге күртеше Құралай"> 
+                            </figure>
+                        </div>
+                        <div class="card-content">
+                            <div class="content is-flex is-flex-direction-column" style="flex-grow: 1;">
+                                <p class="title is-5 mb-1">“Jacket” Күртеше</p>
+                                <p class="is-size-7 has-text-grey mb-3">Жеңіл, жылы; дәстүрлі ою элементтері.</p>
+                                
+                                <div class="mt-auto"> <p class="product-price is-size-4 has-text-weight-bold mb-3">35 000 ₸</p>
+                                    <a href="#" class="button is-dark is-fullwidth">
+                                        <span class="icon"><i class="fas fa-shopping-bag"></i></span>
+                                        <span>Себетке қосу</span>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="column is-one-quarter-desktop is-half-tablet">
+                    <div class="card product-card">
+                        <div class="card-image">
+                            <figure class="image is-4by5">
+                                <img src="css/images/Свитшот.jpg" alt="Әйелдер көйлек Айдын">
+                            </figure>
+                        </div>
+                        <div class="card-content">
+                            <div class="content is-flex is-flex-direction-column" style="flex-grow: 1;">
+                                <p class="title is-5 mb-1">“Sweatshirt” Свитшот</p>
+                                <p class="is-size-7 has-text-grey mb-3">Ұлттық өрнек пен қала стилін қосқан модель.</p>
+                                
+                                <div class="mt-auto">
+                                    <p class="product-price is-size-4 has-text-weight-bold mb-3">28 000 ₸</p>
+                                    <a href="#" class="button is-dark is-fullwidth">
+                                        <span class="icon"><i class="fas fa-shopping-bag"></i></span>
+                                        <span>Себетке қосу</span>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="column is-one-quarter-desktop is-half-tablet">
+                    <div class="card product-card">
+                        <div class="card-image">
+                            <figure class="image is-4by5">
+                                <img src="css/images/футболка.jpeg" alt="OY футболкасы">
+                            </figure>
+                        </div>
+                        <div class="card-content">
+                            <div class="content is-flex is-flex-direction-column" style="flex-grow: 1;">
+                                <p class="title is-5 mb-1">OY Футболка</p>
+                                <p class="is-size-7 has-text-grey mb-3">Минималистік дизайн, табиғи мақта.</p>
+                                
+                                <div class="mt-auto">
+                                    <p class="product-price is-size-4 has-text-weight-bold mb-3">12 500 ₸</p>
+                                    <a href="#" class="button is-dark is-fullwidth">
+                                        <span class="icon"><i class="fas fa-shopping-bag"></i></span>
+                                        <span>Себетке қосу</span>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="column is-one-quarter-desktop is-half-tablet">
+                    <div class="card product-card">
+                        <div class="card-image">
+                            <figure class="image is-4by5">
+                                <img src="css/images/Сөмке.jpg" alt="Оюлы орамал">
+                            </figure>
+                        </div>
+                        <div class="card-content">
+                            <div class="content is-flex is-flex-direction-column" style="flex-grow: 1;">
+                                <p class="title is-5 mb-1">Оюлы Cөмке</p>
+                                <p class="is-size-7 has-text-grey mb-3">Жібек мата, қолдан тігілген нақыш.</p>
+                                
+                                <div class="mt-auto">
+                                    <p class="product-price is-size-4 has-text-weight-bold mb-3">9 900 ₸</p>
+                                    <a href="#" class="button is-dark is-fullwidth">
+                                        <span class="icon"><i class="fas fa-shopping-bag"></i></span>
+                                        <span>Себетке қосу</span>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                </div>
+            
+            <div class="has-text-centered mt-6">
+                <a href="#" class="button is-dark is-outlined is-medium is-rounded">Барлық өнімдерді көру</a>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="section has-background-white-ter">
+        <div class="container is-max-desktop">
+            <h2 class="title is-3 has-text-centered mb-6">OY Clothes Блогы</h2>
+            
+            <div class="columns is-multiline">
+                <div class="column is-one-third">
+                    <div class="box">
+                        <p class="title is-5">Ұлттық оюлар — тарих және мағынасы</p>
+                        <p class="is-size-6 has-text-grey mb-3">Қысқаша мақала: Әрбір оюдың терең мағынасын ашыңыз.</p>
+                        <a href="#" class="button is-text">Толығырақ оқу →</a>
+                    </div>
+                </div>
+                <div class="column is-one-third">
+                    <div class="box">
+                        <p class="title is-5">Матаның түрлері: органикалық пен синтетика</p>
+                        <p class="is-size-6 has-text-grey mb-3">Пайдалы кеңестер: Киім таңдаудағы негізгі айырмашылықтар.</p>
+                        <a href="#" class="button is-text">Толығырақ оқу →</a>
+                    </div>
+                </div>
+                <div class="column is-one-third">
+                    <div class="box">
+                        <p class="title is-5">Киімді қалай күту керек</p>
+                        <p class="is-size-6 has-text-grey mb-3">Күтім нұсқаулары: Тігіс пен оюларды ұзақ сақтау әдістері.</p>
+                        <a href="#" class="button is-text">Толығырақ оқу →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <footer class="footer footer-minimal">
+        <div class="content has-text-centered">
+            <p class="has-text-grey">
+                © 2025 OY Clothes. Барлық құқықтар қорғалған.
+            </p>
+            <p class="is-size-7">
+                <a href="privacy.html" class="has-text-grey">Құпиялық саясаты</a> | 
+                <a href="#" class="has-text-grey">Пайдалану шарттары</a> | 
+                Эл. пошта: <a href="mailto:info@oyclothes.kz" class="has-text-grey">info@oyclothes.kz</a>
+            </p>
+        </div>
+    </footer>
+    </body>
+</html>

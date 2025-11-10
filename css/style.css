@@ -1,0 +1,162 @@
+@import "https://cdn.jsdelivr.net/npm/bulma@1.0.4/css/bulma.min.css";
+/* ======================================
+    OY Clothes Custom CSS Style Guide 
+    Version: 1.0 (Senior Minimalist)
+    Description: Bulma-ны толықтыратын таза ақ-қара/нейтралды стильдер.
+    ======================================
+*/
+
+/* 1. Жалпы және Базалық Реттеулер */
+:root {
+    /* Негізгі түстер */
+    --color-primary: #363636; /* Қара немесе қатты қара сұр (акцент) */
+    --color-secondary: #000000; /* Негізгі мәтін */
+    --color-background: #ffffff;
+    --color-light: #fafafa; /* Ашық фон */
+    --color-border: #dbdbdb;
+    --font-family-base: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue", sans-serif;
+}
+
+body {
+    font-family: var(--font-family-base);
+    background-color: var(--color-background);
+    color: var(--color-secondary);
+}
+
+/* Bulma-ның негізгі түстерін нейтралға ауыстыру (егер қолданылса) */
+.has-text-primary, .button.is-primary { color: var(--color-primary) !important; }
+.has-background-primary { background-color: var(--color-primary) !important; }
+
+/* 2. Типографияны Жақсарту */
+
+/* Негізгі тақырыптарды жұмсарту */
+.title.is-1, .title.is-2 {
+    font-weight: 300; /* Light/Thin */
+    letter-spacing: -0.5px;
+    margin-bottom: 1.5rem;
+}
+
+.subtitle {
+    color: #666;
+    font-weight: 400;
+}
+
+/* Блог және Құпиялық мәтіндеріне оқу ыңғайлылығын қосу */
+.content p, .content ul {
+    line-height: 1.75;
+    margin-bottom: 1.5rem;
+    font-size: 1rem;
+}
+
+/* 3. Навигация және Жоғарғы Бөлімдер */
+
+.navbar-minimal {
+    border-bottom: 1px solid var(--color-border);
+}
+
+.navbar-item {
+    font-size: 0.95rem;
+    text-transform: uppercase;
+}
+
+.hero-minimal {
+    /* Басты беттегі таза фонды ұстау */
+    background-color: var(--color-light); 
+    padding: 6rem 1.5rem;
+}
+
+/* 4. Батырмалар (Акцент) */
+
+.button {
+    border-radius: 0; /* Тегіс, заманауи жиек */
+    text-transform: uppercase;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    padding-left: 1.5em;
+    padding-right: 1.5em;
+}
+
+/* Негізгі CTA: Қара фон, ақ мәтін */
+.button.is-dark {
+    background-color: var(--color-secondary);
+    border-color: var(--color-secondary);
+    color: #fff;
+}
+.button.is-dark:hover {
+    background-color: #1a1a1a;
+    border-color: #1a1a1a;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Екінші CTA: Ақ фон, қара жиек (Outlined) */
+.button.is-outlined.is-dark {
+    background-color: transparent;
+    color: var(--color-secondary);
+    border: 2px solid var(--color-secondary);
+}
+.button.is-outlined.is-dark:hover {
+    background-color: var(--color-secondary);
+    color: #fff;
+}
+
+/* 5. Карточкалар және Grid Элементтер */
+
+/* Артықшылықтар блогындағы Box стилін тазалау */
+.box {
+    box-shadow: none;
+    border: 1px solid var(--color-border);
+    background-color: var(--color-background);
+    transition: all 0.3s ease;
+}
+.box:hover {
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+/* Тауарлар картасын қайта реттеу */
+.product-card { 
+    border: 1px solid var(--color-border);
+    border-radius: 0;
+}
+.product-card:hover {
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08); 
+    transform: translateY(-4px); 
+}
+
+/* Тауардың бағасы (Акцент) */
+.product-price {
+    font-weight: 700;
+    color: var(--color-secondary); /* Қатты қара */
+}
+
+/* 6. Төменгі Колонтитул (Footer) */
+.footer-minimal {
+    border-top: 1px solid var(--color-border);
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+    font-size: 0.85rem;
+    color: #666;
+    background-color: var(--color-light);
+}
+
+.footer-minimal a {
+    color: #666;
+    text-decoration: none;
+    border-bottom: 1px solid transparent;
+}
+.footer-minimal a:hover {
+    color: var(--color-secondary);
+    border-bottom-color: var(--color-secondary);
+}
+
+/* 7. Форма Элементтерін Тазарту */
+.input, .textarea {
+    border-radius: 0;
+    border-color: var(--color-border);
+    box-shadow: none;
+    transition: border-color 0.3s;
+}
+.input:focus, .textarea:focus {
+    border-color: var(--color-secondary);
+    box-shadow: 0 0 0 0.125em rgba(54, 54, 54, 0.1); /* Жұқа қара фокус */
+}
